@@ -1,0 +1,11 @@
+transaction_id,customer_id,amount,merchant,country,city,device,device_id,ip_country,hour,is_new_device,past_24h_txn_count,avg_customer_amount,status
+TXN001,CUST001,50000,Fuel Station,India,Bangalore,Android,DVC101,India,10,false,2,4000,FRAUD
+TXN002,CUST002,800,Amazon,India,Delhi,iPhone,DVC102,India,14,false,1,1200,LEGIT
+TXN003,CUST003,75000,Fuel Station,India,Mumbai,Android,DVC999,Nigeria,2,true,18,5000,FRAUD
+TXN004,CUST004,1200,Swiggy,India,Pune,Android,DVC104,India,20,false,3,1000,LEGIT
+TXN005,CUST005,90000,Crypto Exchange,India,Bangalore,Windows,DVC888,Russia,1,true,25,7000,FRAUD
+TXN006,CUST006,650,Fuel Station,India,Chennai,Android,DVC106,India,9,false,1,900,LEGIT
+TXN007,CUST007,30000,Electronics Store,India,Hyderabad,iPhone,DVC777,India,23,true,10,4000,FRAUD
+TXN008,CUST008,450,Zomato,India,Bangalore,Android,DVC108,India,13,false,2,600,LEGIT
+TXN009,CUST009,100000,Fuel Station,India,Delhi,Android,DVC909,China,3,true,30,8000,FRAUD
+TXN010,CUST010,1500,Flipkart,India,Kolkata,Android,DVC110,India,16,false,2,1800,LEGIT
