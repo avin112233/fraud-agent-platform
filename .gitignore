@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.vscode/
+
+fraud_audit.db
+audit_logs.csv
+
+reports/
+
+models/
+
+.venv/
+venv/
